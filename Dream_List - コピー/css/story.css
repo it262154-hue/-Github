@@ -1,0 +1,13 @@
+#app{max-width:480px;margin:0 auto;padding:16px 16px 100px;overflow-wrap:anywhere}
+.st-btn,#app button,#app input:not([type=radio]):not([type=checkbox]),#app select{min-height:44px;font:inherit}
+.st-btn{display:flex;align-items:center;justify-content:center;margin:8px 0}
+
+.st-scene{display:block;width:100%;border-radius:16px}
+.st-scene path,.st-scene ellipse,.st-scene circle{filter:drop-shadow(1px 3px 0 rgba(32,40,59,.18))}
+.st-locked svg{filter:brightness(.25) saturate(0)}.st-stall svg{filter:saturate(.5)}
+.st-nav{display:flex;justify-content:space-between;align-items:center;gap:4px}
+.st-dots{display:flex;flex-wrap:wrap;justify-content:center}
+.st-dots button{width:32px;border:0;background:none;padding:0;color:var(--main)}
+.st-glow{animation:st-glow 2s ease-in-out infinite}.st-float{animation:st-float 3s ease-in-out infinite}
+@keyframes st-glow{50%{opacity:.35}}@keyframes st-float{50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.st-glow,.st-float{animation:none}}

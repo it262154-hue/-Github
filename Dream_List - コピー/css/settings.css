@@ -1,0 +1,108 @@
+/* 設定画面だけのCSS */
+/* =========================
+   設定画面
+========================= */
+
+.settings-container {
+    max-width: 760px;
+}
+
+/* 設定カード */
+
+.settings-panel {
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.settings-panel h2 {
+    margin-bottom: 17px;
+}
+
+/* プロフィール */
+
+.profile-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 4px 0 16px;
+
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 15px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    display: grid;
+    place-items: center;
+
+    background: #e6f3ff;
+    color: var(--navy);
+
+    font-size: 21px;
+    font-weight: 850;
+}
+
+.profile-row strong {
+    font-size: 15px;
+}
+
+.profile-row p {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 4px 0 0;
+}
+
+/* ボタン */
+
+.settings-panel .btn {
+    margin-top: 16px;
+    margin-right: 8px;
+}
+
+/* 保存メッセージ */
+
+.success-message {
+    font-size: 12px;
+    color: #25845e;
+    min-height: 16px;
+}
+
+/* アプリ情報 */
+
+.setting-line {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+}
+
+.setting-line:last-child {
+    border: 0;
+}
+
+.setting-line span,
+.danger-panel p {
+    color: var(--muted);
+}
+
+/* アカウント操作 */
+
+.danger-panel p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.danger-panel .btn {
+    display: block;
+    width: 100%;
+
+    margin: 12px 0 0;
+}

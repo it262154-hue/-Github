@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>設定 | Dream List</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/settings.css">
+</head>
+
+<body>
+
+    <!-- 共通ヘッダー -->
+    <div id="appHeader"></div>
+
+    <main class="page-container settings-container">
+
+        <!-- ページタイトル -->
+        <section class="page-title">
+
+            <p class="eyebrow">SETTINGS</p>
+
+            <h1>設定</h1>
+
+            <p>アカウントやアプリの情報を管理できます。</p>
+
+        </section>
+
+        <!-- プロフィール設定 -->
+        <section class="panel settings-panel">
+
+            <h2>プロフィール</h2>
+
+            <div class="profile-row">
+
+                <div class="avatar" id="avatarInitial">D</div>
+
+                <div>
+                    <strong id="profileName">Dreamer</strong>
+                    <p id="profileEmail">メールアドレス未登録</p>
+                </div>
+
+            </div>
+
+            <label for="settingNickname">ニックネーム</label>
+
+            <input id="settingNickname" type="text" maxlength="20" placeholder="ニックネーム">
+
+            <label for="settingEmail">メールアドレス</label>
+
+            <input id="settingEmail" type="email" placeholder="example@mail.com">
+
+            <button id="saveProfile" class="btn btn-primary">
+                変更を保存
+            </button>
+
+            <p id="saveMessage" class="success-message" role="status"></p>
+
+        </section>
+
+        <!-- アプリ情報 -->
+        <section class="panel settings-panel">
+
+            <h2>アプリについて</h2>
+
+            <div class="setting-line">
+                <span>アプリ名</span>
+                <strong>Dream List</strong>
+            </div>
+
+            <div class="setting-line">
+                <span>バージョン</span>
+                <strong>開発版 0.1</strong>
+            </div>
+
+        </section>
+
+        <!-- アカウント操作 -->
+        <section class="panel settings-panel danger-panel">
+
+            <h2>アカウント操作</h2>
+
+            <p>
+                ログアウトするとログイン画面に戻ります。
+                保存済みのデータは削除されません。
+            </p>
+
+            <button id="logoutButton" class="btn btn-outline">
+                ログアウト
+            </button>
+
+            <button id="resetButton" class="btn btn-danger-outline">
+                このブラウザのデータを初期化
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- 共通下部タブ -->
+    <div id="bottomNav"></div>
+
+    <script src="js/sample-data.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/settings.js"></script>
+
+</body>
+
+</html>

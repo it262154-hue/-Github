@@ -1,0 +1,410 @@
+/* 共通CSS: 色・ボタン・カード・ヘッダー・下部タブ。担当者だけが触る */
+/* =========================
+   共通カラー
+========================= */
+
+:root {
+    --navy: #20283B;
+    --sky: #DCEEFF;
+    --yellow: #FFD65A;
+    --white: #FFFFFF;
+    --aqua: #78CDE0;
+
+    --ink: #263248;
+    --muted: #718096;
+    --line: #E5EDF5;
+
+    --shadow: 0 8px 24px rgba(32, 40, 59, 0.08);
+}
+
+/* =========================
+   基本設定
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(180deg,
+            #eaf5ff 0,
+            #f7fbff 360px,
+            #f7fbff 100%);
+
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    min-height: 100vh;
+    padding-bottom: 92px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* =========================
+   ヘッダー
+========================= */
+
+.site-header {
+    height: 68px;
+
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid var(--line);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 max(22px, calc((100% - 1060px) / 2));
+
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+    backdrop-filter: blur(12px);
+}
+
+.header-brand {
+    font-weight: 850;
+    font-size: 21px;
+    color: var(--navy);
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header-brand span {
+    color: #f1bd25;
+    font-size: 25px;
+}
+
+.header-user {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* =========================
+   メインコンテンツ
+========================= */
+
+.page-container {
+    width: min(100% - 36px, 1000px);
+    margin: 28px auto 44px;
+}
+
+/* =========================
+   下部タブ
+========================= */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 20;
+
+    background: #fff;
+    border-top: 1px solid var(--line);
+
+    display: flex;
+    justify-content: center;
+
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom));
+
+    box-shadow: 0 -5px 20px rgba(32, 40, 59, 0.05);
+}
+
+.bottom-nav-inner {
+    width: min(100%, 650px);
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    gap: 3px;
+
+    color: #8390a2;
+    font-size: 11px;
+
+    padding: 3px;
+}
+
+.nav-icon {
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.nav-item.active {
+    color: var(--navy);
+    font-weight: 800;
+}
+
+.nav-item.active .nav-icon {
+    color: #e6b82c;
+}
+
+/* =========================
+   カード
+========================= */
+
+.panel,
+.login-card {
+    background: var(--white);
+
+    border: 1px solid rgba(225, 235, 245, 0.8);
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+}
+
+/* =========================
+   ボタン
+========================= */
+
+.btn {
+    border: 0;
+    border-radius: 12px;
+
+    padding: 12px 18px;
+
+    font-weight: 750;
+    cursor: pointer;
+
+    transition: transform 0.15s, opacity 0.15s;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: #fff;
+}
+
+.btn-wide {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.btn-outline {
+    background: #fff;
+    border: 1px solid #cbd6e2;
+    color: var(--navy);
+}
+
+.btn-danger-outline {
+    background: #fff;
+    border: 1px solid #efc4c4;
+    color: #c34b55;
+}
+
+/* =========================
+   共通見出し
+========================= */
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #75bccc;
+    font-weight: 850;
+    margin: 0 0 7px;
+}
+
+.section-block {
+    margin-top: 34px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+
+    margin-bottom: 14px;
+}
+
+.section-heading h2,
+.settings-panel h2 {
+    font-size: 19px;
+    margin: 0;
+    color: var(--navy);
+}
+
+.text-link {
+    font-size: 13px;
+    color: #648ba4;
+    font-weight: 700;
+}
+
+.date-label {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* =========================
+   ログイン画面
+========================= */
+
+.login-page {
+    padding: 24px;
+
+    display: grid;
+    place-items: center;
+
+    background: radial-gradient(circle at 15% 15%,
+            #fff 0 8%,
+            transparent 8.2%), linear-gradient(145deg,
+            #cfe6ff,
+            #eef7ff 65%,
+            #dceeff);
+}
+
+.login-wrap {
+    width: min(100%, 440px);
+}
+
+.login-card {
+    padding: 38px 34px;
+    text-align: center;
+}
+
+.brand-mark {
+    font-size: 50px;
+    color: var(--yellow);
+
+    text-shadow: 2px 3px 0 var(--navy);
+
+    line-height: 1;
+}
+
+.brand-title {
+    font-size: 36px;
+    font-style: italic;
+    color: var(--navy);
+
+    margin: 5px 0;
+}
+
+.brand-copy {
+    font-size: 13px;
+    font-weight: 750;
+
+    margin: 0 0 28px;
+}
+
+.login-form {
+    text-align: left;
+}
+
+.login-form label,
+.settings-panel label {
+    display: block;
+
+    font-size: 13px;
+    font-weight: 750;
+
+    margin: 15px 0 7px;
+}
+
+.login-form input,
+.settings-panel input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #dce5ee;
+    border-radius: 11px;
+
+    background: #fbfdff;
+    outline: none;
+}
+
+.login-form input:focus,
+.settings-panel input:focus {
+    border-color: var(--aqua);
+
+    box-shadow: 0 0 0 3px rgba(120, 205, 224, 0.18);
+}
+
+.form-note {
+    font-size: 11px;
+    line-height: 1.6;
+
+    color: var(--muted);
+    text-align: center;
+}
+
+.error-message {
+    color: #c34b55;
+    font-size: 12px;
+    text-align: center;
+    min-height: 18px;
+}
+
+/* =========================
+   ページタイトル
+========================= */
+
+.page-title {
+    margin: 8px 0 22px;
+}
+
+.page-title h1 {
+    font-size: 27px;
+    color: var(--navy);
+    margin: 0 0 5px;
+}
+
+.page-title>p:last-child {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        height: 60px;
+        padding: 0 18px;
+    }
+
+    .header-brand {
+        font-size: 19px;
+    }
+
+    .header-user {
+        font-size: 11px;
+    }
+
+    .page-container {
+        width: calc(100% - 28px);
+        margin-top: 20px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+
+}

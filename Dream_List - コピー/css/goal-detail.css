@@ -1,0 +1,13 @@
+#app{max-width:480px;margin:0 auto;padding:16px 16px 100px;overflow-wrap:anywhere}
+.gd-btn,#app button,#app input:not([type=radio]):not([type=checkbox]),#app select{min-height:44px;font:inherit}
+.gd-btn{display:flex;align-items:center;justify-content:center;margin:8px 0}
+
+.gd-icon{float:right;width:72px}
+.gd-bar{height:12px;background:#dde5ee;border-radius:9px}.gd-bar i{display:block;height:100%;border-radius:9px;background:var(--main)}
+.gd-task{display:flex;align-items:center;gap:8px}.gd-task label{flex:1;display:flex;gap:10px;align-items:center;min-height:44px}
+.gd-task input{width:24px;height:24px}.gd-done span{text-decoration:line-through;opacity:.6}
+.gd-next{--gd-star:#ffd65a;outline:3px solid var(--gd-star)}
+.gd-add{display:flex;gap:6px}.gd-add input{flex:1;min-width:0}
+.gd-party{text-align:center;font-size:1.2rem}.gd-party b{display:inline-block;animation:gd-pop 1s ease 3}
+@keyframes gd-pop{50%{transform:scale(1.5) rotate(20deg)}}
+@media(prefers-reduced-motion:reduce){.gd-party b{animation:none}}

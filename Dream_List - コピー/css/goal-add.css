@@ -1,0 +1,12 @@
+#app{max-width:480px;margin:0 auto;padding:16px 16px 100px;overflow-wrap:anywhere}
+.ga-btn,#app button,#app input:not([type=radio]):not([type=checkbox]),#app select{min-height:44px;font:inherit}
+.ga-btn{display:flex;align-items:center;justify-content:center;margin:8px 0}
+
+.ga-field,.ga-set{display:block;margin:0 0 16px;border:0;padding:0}
+.ga-field input,.ga-field textarea,.ga-field select{box-sizing:border-box;width:100%;padding:8px}
+.ga-seg{display:flex;gap:4px}.ga-seg label{flex:1;text-align:center}
+.ga-seg input{position:absolute;opacity:0}.ga-seg span{display:block;padding:10px;border:2px solid var(--main);border-radius:12px}
+.ga-seg input:checked+span{background:var(--main);color:var(--card)}.ga-seg input:focus-visible+span{outline:3px solid #e9a800}
+.ga-vis{display:flex;gap:10px;align-items:center;min-height:44px}
+.ga-row{display:grid;grid-template-columns:1fr auto;gap:6px;margin-bottom:12px}.ga-row input{box-sizing:border-box;width:100%}
+.ga-err{--ga-red:#b3261e;color:var(--ga-red);margin:4px 0}.ga-warn{color:#8a5a00;margin:4px 0}

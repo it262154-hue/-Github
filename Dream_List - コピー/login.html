@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#DCEEFF">
+  <title>ログイン・新規登録 | Dream List</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="auth-layout">
+    <a class="back-link" href="index.html" aria-label="スプラッシュ画面へ戻る">← <span>戻る</span></a>
+    <section class="welcome-panel" aria-label="Dream Listの紹介">
+      <div class="welcome-art" aria-hidden="true"><span class="art-star">★</span><span class="art-cloud">☁</span><span class="art-spark">✦</span></div>
+      <p class="panel-kicker">YOUR DREAMS, YOUR STORY</p>
+      <h1>夢への一歩を、<br>ここから。</h1>
+      <p>小さな目標をひとつずつ。<br>あなたの「できた！」を増やしていこう。</p>
+      <div class="progress-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="form-panel">
+      <a class="mini-brand" href="index.html"><span aria-hidden="true">☁</span> Dream <b>List</b></a>
+      <div class="auth-heading">
+        <p class="eyebrow">WELCOME</p>
+        <h2 id="form-title">おかえりなさい</h2>
+        <p id="form-description">ログインして、夢の続きを始めましょう。</p>
+      </div>
+
+      <div class="mode-switch" role="tablist" aria-label="ログインまたは新規登録">
+        <button type="button" class="mode-button active" id="login-tab" role="tab" aria-selected="true">ログイン</button>
+        <button type="button" class="mode-button" id="signup-tab" role="tab" aria-selected="false">新規登録</button>
+      </div>
+
+      <form id="auth-form">
+        <label id="name-field" class="field hidden">お名前
+          <input id="username" name="username" type="text" autocomplete="name" placeholder="例：ゆめ">
+        </label>
+        <label class="field">メールアドレス
+          <input name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+        </label>
+        <label class="field">パスワード
+          <input name="password" type="password" autocomplete="current-password" minlength="6" placeholder="6文字以上" required>
+        </label>
+        <button class="submit-button" type="submit"><span id="submit-label">ログイン</span><span aria-hidden="true">→</span></button>
+        <p class="form-message" id="form-message" aria-live="polite"></p>
+      </form>
+      <p class="terms-note">続けることで、利用規約とプライバシーポリシーに同意したものとみなされます。</p>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>

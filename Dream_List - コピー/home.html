@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ホーム | Dream List</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <!-- 共通ヘッダー -->
+    <div id="appHeader"></div>
+
+    <main class="page-container">
+
+        <!-- ウェルカムエリア -->
+        <section class="welcome-banner">
+
+            <div>
+                <p class="eyebrow">LET'S MAKE IT HAPPEN</p>
+
+                <h1>
+                    一緒に、夢を叶えよう
+                    <span>★</span>
+                </h1>
+
+                <p>小さな一歩から始めてみましょう。</p>
+            </div>
+
+            <div class="banner-star">★</div>
+
+        </section>
+
+        <!-- おすすめの夢リスト -->
+        <section class="section-block">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">RECOMMEND</p>
+                    <h2>おすすめの夢リスト</h2>
+                </div>
+
+                <a href="#" class="text-link" data-coming-soon>
+                    もっと見る →
+                </a>
+            </div>
+
+            <div id="recommendList" class="recommend-grid"></div>
+
+        </section>
+
+        <!-- 今日のやること -->
+        <section class="section-block">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TODAY</p>
+                    <h2>今日のやること</h2>
+                </div>
+
+                <span class="date-label" id="todayDate"></span>
+            </div>
+
+            <div class="panel today-panel">
+
+                <div class="today-icon">✓</div>
+
+                <div class="today-content">
+                    <strong id="todayTask">
+                        今日の目標を決めてみましょう
+                    </strong>
+
+                    <p id="todayHint">
+                        目標を登録すると、ここにタスクが表示されます。
+                    </p>
+                </div>
+
+                <span class="status-pill">今日</span>
+
+            </div>
+
+        </section>
+
+        <!-- 進捗表示 -->
+        <section class="section-block">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">YOUR PROGRESS</p>
+                    <h2>あなたの進捗</h2>
+                </div>
+            </div>
+
+            <div class="panel progress-panel">
+
+                <div class="progress-top">
+                    <div>
+                        <strong>夢への取り組み</strong>
+                        <p>今日も一歩ずつ進んでいきましょう。</p>
+                    </div>
+
+                    <strong class="progress-number" id="progressNumber">
+                        0%
+                    </strong>
+                </div>
+
+                <div class="progress-track">
+                    <div id="progressBar" class="progress-fill"></div>
+                </div>
+
+                <p class="progress-caption">
+                    サンプル表示です。目標・タスク機能の実装後に連動させます。
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 共通下部タブ -->
+    <div id="bottomNav"></div>
+
+    <script src="js/sample-data.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+
+</html>
